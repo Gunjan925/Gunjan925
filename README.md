@@ -1,13 +1,13 @@
 <h1 align="center">I'm Gunjan Innani 🚀</h1>
 
-<h6 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;AI%2FML+Enthusiast%7CXAI;Problem+Solver%7CLearner%7CDSA" alt="Typing SVG" />
-</h6>
+<h4 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=10&speed=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;AI%2FML+Enthusiast%7CXAI;Problem+Solver%7CLearner%7CDSA" alt="Typing SVG" />
+</h4>
 
-<h6 align="center">
+<h4 align="center">
   <a href="mailto:innanigunjan@gmail.com">Email</a> | 
   <a href="https://www.linkedin.com/in/gunjan-innani">LinkedIn</a>
-</h6>
+</h4>
 
 ---
 
@@ -26,55 +26,26 @@
 
 ## :hammer_and_wrench: Tech Stack & Tools
 
-<table align="center" width="100%">
-<tr>
-<td align="center" width="50%">
-
-### 💻 Programming Languages
+<div align="center">
+  
+### 💻 Programming Languages  
 <img src="https://skillicons.dev/icons?i=cpp,java,python,javascript" />
 
-</td>
-
-<td align="center" width="50%">
-
-### 🌐 Frontend Development
+### 🌐 Frontend  
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" />
 
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🗄️ Backend & Databases
+### 🗄️ Backend & Databases  
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgresql,mongodb" />
 
-</td>
-
-<td align="center" width="50%">
-
-### 📱 App Development
+### 📱 App Development  
 <img src="https://skillicons.dev/icons?i=flutter,react" />
 
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🤖 AI / ML
+### 🤖 AI / ML  
 <img src="https://skillicons.dev/icons?i=scikitlearn" />
 
-</td>
-
-<td align="center" width="50%">
-
-### ⚙️ Tools
+### ⚙️ Tools  
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -136,5 +107,5 @@
 ---
 
 <h3 align="center">
-  Made By <a href="https://github.com/yourusername">Gunjan Innani</a> 🚀
+  Made By <a href="https://github.com/Gunjan925">Gunjan Innani</a> 🚀
 </h3>
