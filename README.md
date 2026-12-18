@@ -51,6 +51,19 @@
 
 # :rocket: Featured Projects
 
+## 🤖 [InsightAI](https://github.com/Gunjan925/InsightAI---Prompt-Based-Reporting-System)
+
+> 🔹 AI-powered data analytics and automated reporting platform that transforms raw datasets into meaningful insights.\
+> 🔹 Developed an interactive dashboard that enables users to upload CSV, XLS, and XLSX files and explore datasets through automatically generated visualizations and statistical summaries.\
+> 🔹 Integrated AI-powered data analysis using Large Language Models (Gemini API) to generate contextual insights, identify trends, and provide natural language explanations of datasets.\
+> 🔹 Implemented a Retrieval-Augmented Generation (RAG) pipeline using ChromaDB and Sentence Transformers to enhance context-aware analysis and intelligent question answering.\
+> 🔹 Built an automated report generation system that combines interactive Plotly visualizations with AI-generated analysis into downloadable HTML reports.\
+> 🔹 Designed a modular architecture with separate React frontend, Node.js backend, and FastAPI-based AI service for scalable data processing and analytics.
+
+### 🛠️ Tech Stack
+
+> React.js, Vite, Tailwind CSS, Node.js, Express.js, Python, FastAPI, MySQL, SQLAlchemy, Gemini API, RAG, ChromaDB, Plotly
+
 ## 🛡️ [Saferi](https://github.com/Saanvi-B-star/Safe-routes-recommendation-project) 
 
 > 🔹 AI-powered women safety and smart navigation platform.   
